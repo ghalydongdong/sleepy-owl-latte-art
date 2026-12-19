@@ -6,5 +6,5 @@
 
 A tiny sleepy owl barista pours steamed milk into an oversized mug and produces a proudly crooked heart.
 
-Run `python3 main.py`; it writes `/output/entry.png` (1024x1024 PNG) with PIL only, no network.
+Run `python3 main.py`; it writes `/output/entry.png` (1024x1024 PNG) pre-rendered PNG (render.py) copied by stdlib-only main.py, no network.
 Entered at zero fee.
